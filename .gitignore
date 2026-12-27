@@ -1,0 +1,22 @@
+# Secrets
+.env
+serviceAccountKey.json
+*service-account*.json
+
+# Biometric data and real access codes
+known_faces/*.pkl
+vigilon_access_qr.png
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.bak*
+
+# Media and encrypted captures
+*.enc
+*.mp4
+incoming/
+pending_uploads/
+
+.DS_Store

@@ -1,0 +1,63 @@
+name: vigilon
+description: "Mobile app for the Vigilon anti-theft security system."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  intl: ^0.18.1
+  speech_to_text: ^6.4.1
+  google_fonts: ^6.1.0
+  flutter_web_bluetooth: ^1.1.0
+  flutter_blue_plus: ^1.35.3
+
+  cupertino_icons: ^1.0.8
+
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.2.0
+  firebase_storage: ^13.4.5
+  firebase_messaging: ^16.0.4
+
+  local_auth: ^3.0.2
+
+  share_plus: ^10.1.4
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  flutter_launcher_icons: ^0.13.1
+
+
+# ============================================================
+# APP ICON
+# ============================================================
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/vigilon_logo.png"
+  remove_alpha_ios: true
+
+
+# ============================================================
+# FLUTTER
+# ============================================================
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/vigilon_logo.png
+    - assets/login.jpeg
+    - assets/access_qr.png

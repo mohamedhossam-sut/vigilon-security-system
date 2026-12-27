@@ -1,0 +1,9 @@
+firebase-admin
+insightface
+numpy
+onnxruntime
+opencv-python
+python-dotenv
+pyzbar
+qrcode[pil]
+requests
